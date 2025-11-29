@@ -1,0 +1,8 @@
+{
+  "/page": "app/page.js",
+  "/game/[id]/page": "app/game/[id]/page.js",
+  "/game/blackmythwukong/page": "app/game/blackmythwukong/page.js",
+  "/_not-found/page": "app/_not-found/page.js",
+  "/category/action/page": "app/category/action/page.js",
+  "/login-frame/page": "app/login-frame/page.js"
+}
